@@ -1,0 +1,8 @@
+# Ignore env files anywhere
+.env
+.env.*
+
+# Ignore virtual environments anywhere
+.venv/
+venv/
+env/

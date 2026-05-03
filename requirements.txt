@@ -1,0 +1,8 @@
+langchain
+langgraph
+python-dotenv
+langsmith
+ipykernel
+langchain-openai
+python-dotenv
+langchain-tavily
